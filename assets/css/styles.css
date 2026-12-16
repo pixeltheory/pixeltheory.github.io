@@ -129,7 +129,7 @@ h1, h2, h3, p { margin: 0; }
 }
 @media (max-width: 900px) {
   .hero .wrap { grid-template-columns: 1fr; }
-  .hero-heart { width: 144px; height: 123px; }
+  .hero-heart { display: none; }
   .tiles { grid-template-columns: 1fr; }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
