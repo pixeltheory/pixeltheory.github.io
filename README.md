@@ -1,6 +1,6 @@
 # pixeltheory.github.io
 
-Celeste Pang's UX/UI portfolio (Player One direction). Plain HTML/CSS, no build step. Served by GitHub Pages from `master`; `CNAME` points it at www.celestepang.com.
+Celeste Pang's UX/UI portfolio
 
 - `index.html` – homepage (work, about)
 - `under-construction.html` – temporary target for case study links
