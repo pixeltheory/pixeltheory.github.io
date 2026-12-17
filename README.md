@@ -3,8 +3,11 @@
 Celeste Pang's UX/UI portfolio
 
 - `index.html` – homepage (work, about)
-- `under-construction.html` – temporary target for case study links
+- `arkheron.html` – Arkheron case study (built from the Figma frame "Case Study – Arkheron")
+- `under-construction.html` – temporary target for the other case study links
 - `celestepang_resume_2026.pdf` – resume (linked as "Download resume")
 - `404.html` – not-found page
 - `assets/css/styles.css` – all styles (colour tokens at the top)
-- `assets/img/` – images exported from the Figma file "portfolio-stuff"
+- `assets/js/lightbox.js` – lightbox carousel for any `a[data-lightbox]` link (images and videos)
+- `assets/img/` – images exported from the Figma file "portfolio-stuff" (case study media in `assets/img/arkheron/`)
+- `assets/video/` – case study videos

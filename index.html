@@ -19,7 +19,11 @@
       <img src="/assets/img/pixel-heart.svg" alt="" width="40" height="34">
       <span>Celeste Pang</span>
     </a>
-    <nav class="nav" aria-label="Main">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu" hidden>
+      <svg class="menu-toggle__open" viewBox="0 0 8 7" width="20" height="18" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 0h8v1H0zM0 3h8v1H0zM0 6h8v1H0z"/></svg>
+      <svg class="menu-toggle__close" viewBox="0 0 7 7" width="18" height="18" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 0h1v1H0zM6 0h1v1H6zM1 1h1v1H1zM5 1h1v1H5zM2 2h1v1H2zM4 2h1v1H4zM3 3h1v1H3zM2 4h1v1H2zM4 4h1v1H4zM1 5h1v1H1zM5 5h1v1H5zM0 6h1v1H0zM6 6h1v1H6z"/></svg>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Main">
       <a href="/#work">Work</a>
       <a href="/#about">About</a>
       <a class="alt" href="/celestepang_resume_2026.pdf" download>Download resume <span class="visually-hidden">(PDF)</span></a>
@@ -43,7 +47,7 @@
   <div class="wrap">
     <h2 class="h2" id="work-title">Select Projects</h2>
 
-    <a class="card featured" href="/under-construction.html">
+    <a class="card featured" href="/arkheron.html">
       <div class="featured__img">
         <img src="/assets/img/arkheron-featured.jpg" alt="" width="1025" height="534">
       </div>
@@ -51,7 +55,7 @@
         <p class="badge pixel">Latest project</p>
         <p class="studio pixel">Bonfire Studios</p>
         <img class="wordmark" src="/assets/img/arkheron-wordmark.png" alt="Arkheron" width="375" height="63">
-        <div>
+        <div class="tile__text">
           <h3 class="title">Shipping Arkheron</h3>
           <p class="meta pixel">PC, Xbox, PS5 · 2023 - 2026</p>
         </div>
@@ -130,8 +134,8 @@
     <h2 class="h2" id="about-title">About Me</h2>
     <div class="about__main">
       <figure class="portrait">
-        <img class="photo" src="/assets/img/celeste.jpg" alt="Celeste smiling and making half of a heart shape with her hand." width="286" height="345">
-        <img class="arrow" src="/assets/img/pixel-arrow.png" alt="" width="69" height="60">
+        <img class="photo" src="/assets/img/celeste.png" alt="Celeste smiling and making half of a heart shape with her hand." width="286" height="345" loading="lazy" decoding="async">
+        <img class="arrow" src="/assets/img/pixel-arrow.svg" alt="" width="85" height="116" loading="lazy" decoding="async">
         <figcaption class="pixel">your half of the heart goes here</figcaption>
       </figure>
       <div class="facts">
@@ -163,5 +167,7 @@
     </nav>
   </div>
 </footer>
+<script src="/assets/js/menu.js" defer></script>
+<script src="/assets/js/reveal.js" defer></script>
 </body>
 </html>

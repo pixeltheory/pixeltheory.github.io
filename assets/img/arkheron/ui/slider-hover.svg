@@ -1,0 +1,31 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="320" height="40.1093" viewBox="0 0 320 40.1093" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Slider/Hover">
+<path id="Endcap L" d="M21 19.5596C20.88 19.5596 17.28 19.3696 14.87 16.6896L14.5 16.2796L14.13 16.6896C11.72 19.3796 8.1 19.5596 8 19.5596V20.5496C8.14 20.5496 11.72 20.7396 14.13 23.4196L14.5 23.8296L14.87 23.4196C17.28 20.7396 20.88 20.5496 21 20.5496V19.5596ZM14.5 22.3796C13.25 21.1396 11.8 20.4496 10.59 20.0596C11.8 19.6696 13.25 18.9796 14.5 17.7396C15.75 18.9796 17.2 19.6696 18.41 20.0596C17.2 20.4496 15.75 21.1396 14.5 22.3796Z" fill-rule="evenodd" clip-rule="evenodd" fill="#A39E8B"/>
+<path id="Endcap R" d="M312 19.5596C311.88 19.5596 308.28 19.3696 305.87 16.6896L305.5 16.2796L305.13 16.6896C302.72 19.3796 299.1 19.5596 299 19.5596V20.5496C299.14 20.5496 302.72 20.7396 305.13 23.4196L305.5 23.8296L305.87 23.4196C308.28 20.7396 311.88 20.5496 312 20.5496V19.5596ZM305.5 22.3796C304.25 21.1396 302.8 20.4496 301.59 20.0596C302.8 19.6696 304.25 18.9796 305.5 17.7396C306.75 18.9796 308.2 19.6696 309.41 20.0596C308.2 20.4496 306.75 21.1396 305.5 22.3796Z" fill-rule="evenodd" clip-rule="evenodd" fill="#A39E8B"/>
+<rect id="Track line" x="21" y="19.5546" width="278" height="1" fill="#A39E8B"/>
+<rect id="Fill (value)" x="20.5" y="17.5546" width="111.6" height="5" rx="2.5" fill="url(#paint0_linear_0_239)" stroke="#161A1A"/>
+<g id="Thumb" filter="url(#filter0_d_0_239)">
+<path id="Diamond" d="M144.173 18.7476C139.88 16.3216 136.24 12.7746 133.907 8.48163L132.6 6.05463L131.293 8.48163C128.867 12.7746 125.32 16.4146 121.027 18.7476L118.6 20.0546L121.027 21.3616C125.32 23.7876 128.96 27.3346 131.293 31.6276L132.6 34.0546L133.907 31.6276C136.333 27.3346 139.88 23.6946 144.173 21.3616L146.6 20.0546L144.173 18.7476Z" fill="url(#paint1_linear_0_239)" stroke="#161A1A"/>
+<path id="Hover ring" d="M145 18.6546C140.4 16.0546 136.5 12.2546 134 7.65463L132.6 5.05463L131.2 7.65463C128.6 12.2546 124.8 16.1546 120.2 18.6546L117.6 20.0546L120.2 21.4546C124.8 24.0546 128.7 27.8546 131.2 32.4546L132.6 35.0546L134 32.4546C136.6 27.8546 140.4 23.9546 145 21.4546L147.6 20.0546L145 18.6546Z" stroke="#CCC8BC"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_239" x="112.545" y="0" width="40.1093" height="40.1093" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_239"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_239" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_239" x1="76.3" y1="17.0546" x2="76.3" y2="23.0546" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B29024"/>
+<stop offset="1" stop-color="#8C6E1C"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_239" x1="132.6" y1="6.05463" x2="132.6" y2="34.0546" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B29024"/>
+<stop offset="1" stop-color="#8C6E1C"/>
+</linearGradient>
+</defs>
+</svg>

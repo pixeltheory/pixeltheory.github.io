@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="320" height="40" viewBox="0 0 320 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Slider/Disabled" opacity="0.4">
+<path id="Endcap L" d="M21 19.505C20.88 19.505 17.28 19.315 14.87 16.635L14.5 16.225L14.13 16.635C11.72 19.325 8.1 19.505 8 19.505V20.495C8.14 20.495 11.72 20.685 14.13 23.365L14.5 23.775L14.87 23.365C17.28 20.685 20.88 20.495 21 20.495V19.505ZM14.5 22.325C13.25 21.085 11.8 20.395 10.59 20.005C11.8 19.615 13.25 18.925 14.5 17.685C15.75 18.925 17.2 19.615 18.41 20.005C17.2 20.395 15.75 21.085 14.5 22.325Z" fill-rule="evenodd" clip-rule="evenodd" fill="#A39E8B"/>
+<path id="Endcap R" d="M312 19.505C311.88 19.505 308.28 19.315 305.87 16.635L305.5 16.225L305.13 16.635C302.72 19.325 299.1 19.505 299 19.505V20.495C299.14 20.495 302.72 20.685 305.13 23.365L305.5 23.775L305.87 23.365C308.28 20.685 311.88 20.495 312 20.495V19.505ZM305.5 22.325C304.25 21.085 302.8 20.395 301.59 20.005C302.8 19.615 304.25 18.925 305.5 17.685C306.75 18.925 308.2 19.615 309.41 20.005C308.2 20.395 306.75 21.085 305.5 22.325Z" fill-rule="evenodd" clip-rule="evenodd" fill="#A39E8B"/>
+<rect id="Track line" x="21" y="19.5" width="278" height="1" fill="#A39E8B"/>
+<rect id="Fill (value)" x="20.5" y="17.5" width="111.6" height="5" rx="2.5" fill="#4A4740" stroke="#161A1A"/>
+<g id="Thumb" filter="url(#filter0_d_0_172)">
+<path id="Diamond" d="M144.173 18.693C139.88 16.267 136.24 12.72 133.907 8.427L132.6 6L131.293 8.427C128.867 12.72 125.32 16.36 121.027 18.693L118.6 20L121.027 21.307C125.32 23.733 128.96 27.28 131.293 31.573L132.6 34L133.907 31.573C136.333 27.28 139.88 23.64 144.173 21.307L146.6 20L144.173 18.693Z" fill="url(#paint0_linear_0_172)" stroke="#161A1A"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_172" x="113.545" y="0.945466" width="38.1091" height="38.1091" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_172"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_172" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_172" x1="132.6" y1="6" x2="132.6" y2="34" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B29024"/>
+<stop offset="1" stop-color="#8C6E1C"/>
+</linearGradient>
+</defs>
+</svg>
