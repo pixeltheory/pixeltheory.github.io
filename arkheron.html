@@ -13,6 +13,7 @@
 <script src="/assets/js/lightbox.js" defer></script>
 <script src="/assets/js/section-nav.js" defer></script>
 <script src="/assets/js/reveal.js" defer></script>
+<script src="/assets/js/hero-video.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -40,19 +41,24 @@
 <!-- Hero -->
 <section class="cs-hero" aria-labelledby="cs-title">
   <div class="wrap">
-    <a class="cs-hero__art" href="/assets/img/arkheron/hero-screen.jpg" data-lightbox data-caption="Arkheron gameplay">
-      <img class="cs-hero__bg" src="/assets/img/arkheron/ui/hero-bg.svg" alt="" width="554" height="577">
+    <div class="cs-hero__art">
+      <span class="cs-hero__bg" aria-hidden="true"><span class="cs-hero__bg-outer"></span><span class="cs-hero__bg-inner"></span></span>
       <span class="cs-hero__frame">
         <img src="/assets/img/arkheron/ui/hero-layer1.svg" alt="" width="655" height="462">
         <img class="hf-v4" src="/assets/img/arkheron/ui/hero-v4.svg" alt="" width="181" height="117">
         <img class="hf-v5" src="/assets/img/arkheron/ui/hero-v5.svg" alt="" width="184" height="8">
         <img class="hf-v6" src="/assets/img/arkheron/ui/hero-v6.svg" alt="" width="646" height="382">
-        <img class="hf-screen" src="/assets/img/arkheron/hero-screen-thumb.jpg" alt="Arkheron gameplay: three players fight in a ruined library arena, with the ability bar and team health at the bottom of the screen." width="1400" height="788">
+        <span class="hf-screen hf-video" data-youtube="2q-vxoejYf4">
+          <img class="hf-video__poster" src="https://i.ytimg.com/vi/2q-vxoejYf4/maxresdefault.jpg" alt="" width="1280" height="720">
+          <button class="hf-video__play" type="button" aria-label="Play the Arkheron video">
+            <svg viewBox="0 0 7 9" width="21" height="27" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 0h2v9H0zM2 1h2v7H2zM4 2h2v5H4zM6 3h1v3H6z"/></svg>
+          </button>
+        </span>
         <img class="hf-v7" src="/assets/img/arkheron/ui/hero-v7.svg" alt="" width="622" height="2">
         <img class="hf-v8" src="/assets/img/arkheron/ui/hero-v8.svg" alt="" width="622" height="2">
         <img class="hf-v9" src="/assets/img/arkheron/ui/hero-v9.svg" alt="" width="622" height="350">
       </span>
-    </a>
+    </div>
     <div class="cs-hero__content">
       <div class="cs-hero__titles">
         <p class="cs-hero__studio pixel">Bonfire Studios</p>
@@ -73,9 +79,9 @@
   <div class="wrap">
     <h2 class="h2" id="overview-title">Overview</h2>
     <div class="cs-cards">
-      <div class="cs-card"><h3 class="pixel">The goal</h3><p>Ship on Steam, Xbox and PlayStation with meta-progression, customization and social, and plan the live service roadmap.</p></div>
-      <div class="cs-card"><h3 class="pixel">My role</h3><p>Plan features with production and engineering, designing and overseeing everything outside core gameplay, and support in-game features when needed.</p></div>
-      <div class="cs-card"><h3 class="pixel">outcome</h3><p>Although Arkheron could not sustain a playerbase and needed to shut down due to extenuating circumstances, it earned strong reviews and a devoted following.</p></div>
+      <div class="cs-card"><h3 class="pixel">The Goal</h3><p>Ship on Steam, Xbox and PlayStation with meta-progression, customization and social, and plan the live service roadmap.</p></div>
+      <div class="cs-card"><h3 class="pixel">My Contributions</h3><p>Plan features with production and engineering, designing and overseeing everything outside core gameplay, and support in-game features when needed.</p></div>
+      <div class="cs-card"><h3 class="pixel">Outcome</h3><p>Although Arkheron could not sustain a playerbase and needed to shut down due to extenuating circumstances, it earned strong reviews and a devoted following.</p></div>
     </div>
     <div class="cs-stats">
       <div class="cs-stat"><p class="cs-stat__value pixel">very Positive</p><p class="cs-stat__label">Steam rating from 695 reviews, as of Dec 16, 2026</p></div>

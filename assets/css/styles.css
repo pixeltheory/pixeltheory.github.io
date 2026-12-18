@@ -127,16 +127,26 @@ h1, h2, h3, p { margin: 0; }
 .cs-lead, .cs-head__body, .cs-card p, .goal p { color: var(--muted); font-size: var(--body); line-height: 1.55; }
 
 .cs-hero .wrap { display: grid; grid-template-columns: minmax(0, 655px) minmax(0, 711px); justify-content: space-between; align-items: center; gap: 40px; padding-block: 40px; }
-.cs-hero__art { position: relative; display: block; aspect-ratio: 655 / 576.73; transition: transform .12s ease; }
-.cs-hero__art:hover { transform: translate(-3px, -3px); }
+.cs-hero__art { position: relative; display: block; aspect-ratio: 655 / 576.73; }
 .cs-hero__art img { position: absolute; max-width: none; }
-.cs-hero__bg { left: 7.786%; top: 0; width: 84.58%; height: 100%; }
+.cs-hero__bg { position: absolute; left: 7.786%; top: 0; width: 84.58%; height: 100%; }
+/* The pixel halftone is two masked layers so each can flash gold and settle to its resting colour */
+.cs-hero__bg-outer, .cs-hero__bg-inner { position: absolute; inset: 0; -webkit-mask: var(--m) center / 100% 100% no-repeat; mask: var(--m) center / 100% 100% no-repeat; }
+.cs-hero__bg-outer { --m: url("../img/arkheron/ui/hero-bg-outer.svg"); background: #c1a250; opacity: .3; }
+.cs-hero__bg-inner { --m: url("../img/arkheron/ui/hero-bg-inner.svg"); background: #9d850d; opacity: .1; }
 .cs-hero__frame { position: absolute; left: 0; top: 12.658%; width: 100%; aspect-ratio: 655 / 462; }
 .cs-hero__frame > img:first-child { inset: 0; width: 100%; height: 100%; }
 .hf-v4 { top: 71.96%; left: 36.15%; width: 27.59%; height: 25.30%; }
 .hf-v5 { top: 97.26%; left: 35.96%; width: 28.07%; height: 1.76%; }
 .hf-v6 { top: 0.98%; left: 0.69%; width: 98.62%; height: 82.58%; }
-.cs-hero__frame .hf-screen { top: 4.66%; left: 2.95%; width: 94.07%; height: 75%; object-fit: cover; }
+.cs-hero__frame .hf-screen { position: absolute; top: 4.66%; left: 2.95%; width: 94.07%; height: 75%; object-fit: cover; }
+/* Screen overlays sit above the video but let clicks through */
+.hf-v7, .hf-v8, .hf-v9 { pointer-events: none; }
+.hf-video { display: block; overflow: hidden; background: #000; }
+.hf-video__poster, .hf-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+.hf-video__play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: grid; place-items: center; width: 72px; height: 72px; padding: 0 0 0 6px; background: rgba(11, 14, 26, .78); border: 3px solid #c1a150; color: #c1a150; cursor: pointer; box-shadow: 4px 4px 0 rgba(0, 0, 0, .5); transition: background-color .12s ease, color .12s ease, transform .12s ease; }
+.hf-video__play svg { fill: currentColor; }
+.hf-video__play:hover { background: #c1a150; color: var(--bg); transform: translate(-2px, -2px); }
 .hf-v7 { top: 4.52%; left: 2.51%; width: 94.98%; height: 0.51%; }
 .hf-v8 { top: 79.76%; left: 2.51%; width: 94.97%; height: 0.52%; }
 .hf-v9 { top: 4.52%; left: 2.51%; width: 94.98%; height: 75.75%; }
@@ -428,3 +438,87 @@ html:has(.cs-nav) { scroll-padding-top: 66px; }
   .tiles > li:nth-child(3) { animation-delay: 1.05s; }
   .tiles > li:nth-child(4) { animation-delay: 1.15s; }
 }
+
+/* Case study hero entrance (Figma prototype): the monitor lands from ~123% in 0.2s ease-out,
+   then the halftone plays Figma frames 406 > 407 > 408 > 410 (0.15s each, ease-out):
+   inner ring lights up, outer ring joins as the inner dims, then both settle to their resting opacity.
+   The headline, intro and details rise in alongside, then the overview follows. */
+@keyframes monitor-land { from { opacity: 0; transform: scale(1.226); } 30% { opacity: 1; } to { opacity: 1; transform: scale(1); } }
+@keyframes bg-inner-on { 0% { opacity: 0; } 25% { opacity: 1; } 50% { opacity: .5; } 75% { opacity: .2; } 100% { opacity: .1; } }
+@keyframes bg-outer-on { 0%, 25% { opacity: 0; } 50%, 75% { opacity: .7; } 100% { opacity: .3; } }
+@media (prefers-reduced-motion: no-preference) {
+  .cs-hero__frame { animation: monitor-land .2s ease-out .25s backwards; }
+  .cs-hero__bg-inner { animation: bg-inner-on .6s ease-out .45s backwards; }
+  .cs-hero__bg-outer { animation: bg-outer-on .6s ease-out .45s backwards; }
+  .cs-hero__studio { animation: rise-in .7s cubic-bezier(.2, .7, .2, 1) .15s backwards; }
+  .cs-hero h1 { animation: rise-in .7s cubic-bezier(.2, .7, .2, 1) .25s backwards; }
+  .cs-hero .cs-lead { animation: rise-in .7s cubic-bezier(.2, .7, .2, 1) .37s backwards; }
+  .cs-hero .cs-details { animation: rise-in .7s cubic-bezier(.2, .7, .2, 1) .49s backwards; }
+  .cs-overview .wrap > * { animation: rise-in .7s cubic-bezier(.2, .7, .2, 1) .65s backwards; }
+  .cs-overview .wrap > :nth-child(2) { animation-delay: .77s; }
+  .cs-overview .wrap > :nth-child(3) { animation-delay: .89s; }
+}
+
+/* Overwatch Profiles case study (overwatch-profiles.html).
+   Reuses the Arkheron case study parts; these rules cover the layouts that are new here. */
+.cs--ow .cs-hero__bg-outer, .cs--ow .cs-hero__bg-inner { background: #484082; opacity: 1; }
+.cs-head--center { align-items: center; text-align: center; }
+.cs-ow-stats .wrap { padding-block: 112px; gap: 64px; }
+.cs-ow-icons { background: var(--surface); }
+.cs-ow-icons .wrap { padding-block: 112px; gap: 56px; }
+.cs-ow-also .wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 32px; padding-block: 96px; }
+
+/* Goal text beside a before / after pair, on a three column grid */
+.ba { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 24px; }
+.ba > .shots { grid-column: span 2; }
+.ba__text { display: flex; flex-direction: column; gap: 24px; }
+.ba__text h3 { display: flex; flex-direction: column; font-size: 34px; font-weight: 500; line-height: 1.25; }
+.ba__text h3 .pixel { color: var(--yellow); font-size: 24px; }
+.ba__text p { color: var(--muted); font-size: var(--body); line-height: 1.55; }
+
+/* Fun fact + internet reactions row */
+.ow-extras { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px; }
+.ow-extras > * { min-width: 0; } /* let the cards shrink below their screenshots' width on phones */
+.reactions__shot img { width: 100%; }
+.funfact--ow { grid-column: span 2; grid-template-columns: 235px minmax(0, 1fr); }
+.funfact--ow .funfact__shot { width: 235px; aspect-ratio: 456 / 467; }
+.funfact--ow .funfact__shot img { position: static; width: 100%; height: 100%; object-fit: cover; }
+.funfact--ow .funfact__text { gap: 14px; }
+.funfact--ow h3 { font-size: 32px; line-height: 1.25; }
+.reactions { display: flex; flex-direction: column; gap: 20px; padding: 40px; background: var(--bg); border: 1px dashed var(--yellow); }
+.reactions__eyebrow { color: var(--yellow); font-size: 16px; line-height: 24px; }
+.reactions__shot { display: block; width: 392px; max-width: 100%; border: 1px solid transparent; transition: border-color .12s ease; }
+.reactions__shot:hover { border-color: var(--blue); }
+
+.ow-banner { margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.ow-banner .shot { aspect-ratio: 744 / 194; box-shadow: none; border-color: transparent; }
+.ow-banner .shot:hover { box-shadow: 6px 6px 0 var(--line-blue); }
+.ow-banner figcaption { color: var(--blue-light); font-size: 16px; line-height: 24px; text-align: center; }
+
+/* Hero entrance: same timing as Arkheron, but the purple halftone flashes bright and settles fully on */
+@keyframes ow-bg-inner-on { 0% { opacity: 0; } 25% { opacity: 1; filter: brightness(2.2); } 50% { opacity: .5; } 75% { opacity: .85; } 100% { opacity: 1; } }
+@keyframes ow-bg-outer-on { 0%, 25% { opacity: 0; } 50%, 75% { opacity: 1; filter: brightness(1.9); } 100% { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  .cs--ow .cs-hero__bg-inner { animation-name: ow-bg-inner-on; }
+  .cs--ow .cs-hero__bg-outer { animation-name: ow-bg-outer-on; }
+}
+
+@media (max-width: 1200px) {
+  .ba { grid-template-columns: 1fr; }
+  .ba > .shots { grid-column: auto; }
+  .ow-extras { grid-template-columns: 1fr; gap: 24px; }
+  .funfact--ow { grid-column: auto; grid-template-columns: 235px minmax(0, 1fr); gap: 40px; }
+  .cs-ow-also .wrap { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .cs-head--center { align-items: stretch; text-align: left; }
+  .cs-ow-stats .wrap, .cs-ow-icons .wrap, .cs-ow-also .wrap { padding-block: 64px; gap: 48px; }
+  .ba__text h3 { font-size: 28px; }
+  .ba__text h3 .pixel { font-size: 20px; }
+  .funfact--ow { grid-template-columns: 1fr; gap: 24px; }
+  .funfact--ow h3 { font-size: 24px; }
+  .reactions { padding: 20px; }
+}
+/* The longer platform list needs tighter detail spacing to keep all three on one row */
+.cs--ow .cs-details { column-gap: 48px; }
+.cs--ow .cs-details > div + div::before { left: -27.5px; }
