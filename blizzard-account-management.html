@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blizzard Account Management · Celeste Pang</title>
+<meta name="description" content="Case study: redesigning Battle.net Account Management to be responsive, easy to navigate and focused on account security, as part of an initiative to reduce customer support contacts.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Source+Sans+3:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<script src="/assets/js/lightbox.js" defer></script>
+<script src="/assets/js/section-nav.js" defer></script>
+<script src="/assets/js/reveal.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="cs-nav" id="top">
+  <div class="wrap">
+    <a class="cs-nav__home" href="/">
+      <svg class="cs-nav__icon" viewBox="0 0 3 5" width="6" height="10" aria-hidden="true" shape-rendering="crispEdges"><path d="M2 0h1v1H2zM1 1h1v1H1zM0 2h1v1H0zM1 3h1v1H1zM2 4h1v1H2z"/></svg>
+      <span class="cs-nav__label">Home</span>
+    </a>
+    <nav class="cs-nav__sections" aria-label="Case study sections">
+      <button class="cs-nav__btn" type="button" data-section-nav="prev">
+        <svg class="cs-nav__icon" viewBox="0 0 5 3" width="10" height="6" aria-hidden="true" shape-rendering="crispEdges"><path d="M2 0h1v1H2zM1 1h1v1H1zM3 1h1v1H3zM0 2h1v1H0zM4 2h1v1H4z"/></svg>
+        <span class="cs-nav__label">Prev<span class="cs-nav__word"> section</span></span>
+      </button>
+      <span class="cs-nav__dot" aria-hidden="true"></span>
+      <button class="cs-nav__btn" type="button" data-section-nav="next">
+        <span class="cs-nav__label">Next<span class="cs-nav__word"> section</span></span>
+        <svg class="cs-nav__icon" viewBox="0 0 5 3" width="10" height="6" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 0h1v1H0zM4 0h1v1H4zM1 1h1v1H1zM3 1h1v1H3zM2 2h1v1H2z"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="cs cs--bam">
+
+<!-- Hero -->
+<section class="cs-hero" aria-labelledby="cs-title">
+  <div class="wrap">
+    <div class="cs-hero__art">
+      <span class="cs-hero__bg" aria-hidden="true"><span class="cs-hero__bg-outer"></span><span class="cs-hero__bg-inner"></span></span>
+      <span class="cs-hero__frame">
+        <img class="bam-monitor__outline" src="/assets/img/blizzard-account/ui/monitor-outline.svg" alt="" width="535" height="379">
+        <img class="bam-monitor__body" src="/assets/img/blizzard-account/ui/monitor.png" alt="" width="637" height="448">
+        <span class="bam-monitor__screen">
+          <img src="/assets/img/blizzard-account/overview-after.jpg" alt="The redesigned Account Overview: Redeem a Code, Blizzard Balance, Your Information and a Security Checkup at 100% complete." width="1025" height="798">
+        </span>
+      </span>
+    </div>
+    <div class="cs-hero__content">
+      <div class="cs-hero__titles">
+        <p class="cs-hero__studio pixel">Blizzard Entertainment</p>
+        <h1 id="cs-title">Blizzard Account Management</h1>
+      </div>
+      <p class="cs-lead">During my time on the Battle.net team, I was a part of a major strategic initiative to reduce customer support contacts. As a part of this effort, I led the Battle.net Account Management redesign, along with other account-related projects.</p>
+      <dl class="cs-details">
+        <div><dt class="pixel">platforms</dt><dd>PC, Mobile, Web</dd></div>
+        <div><dt class="pixel">role</dt><dd>UX Designer</dd></div>
+        <div><dt class="pixel">timeline</dt><dd>July 2017 - Dec 2018</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- Overview -->
+<section class="cs-overview" aria-labelledby="overview-title">
+  <div class="wrap">
+    <h2 class="h2" id="overview-title">Overview</h2>
+    <div class="cs-cards">
+      <div class="cs-card"><h3 class="pixel">The Goal</h3><p>Update the old Battle.net Account Management site that was designed in 2009 and make it responsive, easy to navigate, and highlight account security to reduce CS contacts.</p></div>
+      <div class="cs-card"><h3 class="pixel">My Contributions</h3><p>I led the UX Design for this project, and was in charge of doing user research, wireframes, overseeing UI, and collaborating with devs and stakeholders.</p></div>
+      <div class="cs-card"><h3 class="pixel">Outcome</h3><p>When we shipped, we had reduced CS contacts by ~10%. To my surprise, it was called out as a major success by our President at the time during our annual holiday party.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Navigation -->
+<section class="cs-section cs-bam-nav" aria-labelledby="nav-title">
+  <div class="wrap">
+    <header class="cs-head cs-head--split">
+      <div class="cs-head__titles">
+        <p class="cs-head__eyebrow pixel">Find it fast</p>
+        <h2 class="cs-head__title" id="nav-title">Updated Navigation</h2>
+      </div>
+      <p class="cs-head__body">The new navigation is designed based on a card sort study and multiple rounds of user testing. Due to the streamlined navigation, users can easily find and edit their information.</p>
+    </header>
+    <a class="bam-diagram" href="/assets/img/blizzard-account/navigation-diagram.png" data-lightbox data-caption="Updated navigation">
+      <img src="/assets/img/blizzard-account/navigation-diagram.png" alt="Site map: Account Overview leads to Account Details, Games &amp; Subscriptions (Manage Subs, Cancel Sub), Security (Authenticator, SMS Protect), Privacy, Connections (Third Party Accounts), Payment Methods (Add and Remove Payment Method) and Transaction History (Order Details), grouped as Your info and games, Security and privacy, and Money related." width="2758" height="1136" loading="lazy">
+    </a>
+  </div>
+</section>
+
+<!-- Home screen -->
+<section class="cs-section cs-bam-home" aria-labelledby="home-title">
+  <div class="wrap">
+    <header class="cs-head cs-head--center">
+      <div class="cs-head__titles">
+        <p class="cs-head__eyebrow pixel">all your info at a glance</p>
+        <h2 class="cs-head__title" id="home-title">Updated Home Screen</h2>
+      </div>
+      <p class="cs-head__body">Based on analytics of the old account management site, we added the most used features to the home page of the new design. We also wanted to emphasize account security, so we added a progress bar to encourage users to sign up for all security features.</p>
+    </header>
+
+    <ul class="shots shots--2 bam-overview" role="list">
+      <li><figure>
+        <a class="shot shot--bam-before" href="/assets/img/blizzard-account/overview-before.jpg" data-lightbox data-caption="Battle.net Account Management overview · before">
+          <img src="/assets/img/blizzard-account/overview-before.jpg" alt="The original 2009 Battle.net Account page: account details and security on the left, a long list of game accounts in the middle and links on the right." width="1214" height="975" loading="lazy">
+        </a>
+        <figcaption class="pixel">battle.net account management overview before</figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot" href="/assets/img/blizzard-account/overview-after.jpg" data-lightbox data-caption="Battle.net Account Management overview · after">
+          <img src="/assets/img/blizzard-account/overview-after.jpg" alt="The redesigned Account Overview: Redeem a Code, Blizzard Balance, Your Information, a Security Checkup at 100% complete, Subscriptions and Recent Purchases." width="1025" height="798" loading="lazy">
+        </a>
+        <figcaption class="pixel">battle.net account management overview after</figcaption>
+      </figure></li>
+    </ul>
+
+    <div class="ba">
+      <div class="ba__text">
+        <h3><span class="pixel">supporting modern tech</span> Make it Responsive</h3>
+        <p>Since the old website was designed in 2009, it was designed for desktop only. One of the main goals of the redesign was to add mobile device support.</p>
+      </div>
+      <ul class="shots bam-responsive" role="list">
+        <li><figure>
+          <a class="shot" href="/assets/img/blizzard-account/responsive.jpg" data-lightbox data-caption="Responsive layouts for tablet and mobile">
+            <img src="/assets/img/blizzard-account/responsive.jpg" alt="The Account Overview on a tablet and a phone, with the cards stacked into one column." width="2024" height="1262" loading="lazy">
+          </a>
+          <figcaption class="pixel">Responsive layouts for tablet and mobile</figcaption>
+        </figure></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- In-line editing -->
+<section class="cs-section cs-bam-inline" aria-labelledby="inline-title">
+  <div class="wrap">
+    <div class="bam-inline__text">
+      <header class="cs-head">
+        <div class="cs-head__titles">
+          <p class="cs-head__eyebrow pixel">reducing load times</p>
+          <h2 class="cs-head__title" id="inline-title">In-line Editing</h2>
+        </div>
+        <p class="cs-head__body">To cut down on pages and surface hard-to-find settings, we moved to in-line editing where it was possible. Due to regional differences and edge cases, we kept each editable area to a small, logical section.</p>
+      </header>
+      <aside class="funfact funfact--bam" aria-labelledby="funfact-title">
+        <div class="funfact__text">
+          <p class="funfact__eyebrow pixel">Fun fact</p>
+          <h3 id="funfact-title">Prior to the update, you’d have to contact Customer Support to change your first name.</h3>
+          <p>Although last name changes still needed a CS ticket, we wanted to let users update their first names without any negative consequences.</p>
+        </div>
+      </aside>
+    </div>
+    <ul class="shots bam-inline__shot" role="list">
+      <li><figure>
+        <a class="shot" href="/assets/img/blizzard-account/inline-editing.jpg" data-lightbox data-caption="In-line input fields">
+          <img src="/assets/img/blizzard-account/inline-editing.jpg" alt="Three steps of editing Personal Information in place: select Update, change the first name and Save, then a confirmation that the information has been updated." width="1160" height="993" loading="lazy">
+        </a>
+        <figcaption class="pixel">in-line input fields</figcaption>
+      </figure></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Also shipped -->
+<section class="cs-section cs-bam-also" aria-labelledby="also-title">
+  <div class="wrap">
+    <ul class="shots" role="list">
+      <li><figure>
+        <a class="shot" href="/assets/img/blizzard-account/mobile-authenticator.jpg" data-lightbox data-caption="App store screenshots for Battle.net Mobile Authenticator">
+          <img src="/assets/img/blizzard-account/mobile-authenticator.jpg" alt="Three app store screenshots: one-tap Approve or Deny on a login request, the approval notification on a phone and a smartwatch, and the Serial and Restore code screen." width="1920" height="1111" loading="lazy">
+        </a>
+        <figcaption class="pixel">app store screenshots for battle.net mobile authenticator</figcaption>
+      </figure></li>
+    </ul>
+    <header class="cs-head">
+      <div class="cs-head__titles">
+        <p class="cs-head__eyebrow pixel">also shipped</p>
+        <h2 class="cs-head__title" id="also-title">Mobile Authenticator</h2>
+      </div>
+      <p class="cs-head__body">Another project in the Reducing CS Contacts initiative was redesigning the Battle.net Mobile Authenticator, along with other account security features. The old auth required an 8-digit code entry, wasn’t secure, and couldn’t be restored if the phone was reset. We added a one-tap approval process, and provided a new restore code.</p>
+    </header>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; Celeste Pang, 2026</p>
+    <nav class="foot-nav" aria-label="Footer">
+      <a class="alt" href="/celestepang_resume_2026.pdf" download>Download resume <span class="visually-hidden">(PDF)</span></a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
